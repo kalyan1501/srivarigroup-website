@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/srivarigroup-website/_next/static/chunks/42onvq6nokjl2.js"
+4:"/srivarigroup-website/_next/static/chunks/3rosnkkrfypvx.js"
+5:"/srivarigroup-website/_next/static/chunks/3fy_xh0r_y19y.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+c:I[22016,["$3","$4","$5"],""]
+d:I[5014,["$3","$4","$5"],"default"]
+e:I[97367,["$3","$4","$5"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3","$4","$5"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:I[27201,["$3","$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"grid min-h-[70dvh] place-items-center bg-navy text-white","children":["$","div",null,{"className":"mx-auto w-full max-w-[88rem] px-5 sm:px-8 lg:px-14 text-center","children":[["$","p",null,{"className":"font-display leading-none text-gold t-hero","children":"404"}],["$","h1",null,{"className":"font-display mt-2 t-h2","children":"This page isn't on the site plan"}],["$","p",null,{"className":"t-body mx-auto mt-5 max-w-md text-white/70","children":"The page may have moved. Head back home or browse our products."}],["$","div",null,{"className":"mt-9 flex flex-wrap justify-center gap-3","children":[["$","$Lc",null,{"href":"/","className":"group inline-flex items-center justify-center gap-3 px-7 py-4 text-[13px] font-bold uppercase tracking-[0.14em] transition-colors duration-300 bg-gold text-navy hover:bg-white","children":["Back home",["$","$Ld",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"transition-transform duration-300 group-hover:translate-x-1","size":16}]]}],["$","$Lc",null,{"href":"/products","className":"group inline-flex items-center justify-center gap-3 px-7 py-4 text-[13px] font-bold uppercase tracking-[0.14em] transition-colors duration-300 border-2 border-white/60 text-white hover:border-gold hover:bg-gold hover:text-navy","children":["Products",["$","$Ld",null,{"icon":"$b:0:1:d:r:props:children:0:props:children:props:children:3:props:children:0:props:children:1:props:icon","className":"transition-transform duration-300 group-hover:translate-x-1","size":16}]]}]]}]]}]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$a"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#070d33"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sri Vari Group | Ready-Mix Concrete, Solid Blocks & Aggregates in Bengaluru"}],["$","meta","1",{"name":"description","content":"Sri Vari Group supplies ready-mix concrete (M5–M70), concrete solid blocks and graded aggregates across Bengaluru. ISO 9001:2015 and QCI certified, IS-compliant quality, since 2002."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://kalyan1501.github.io/srivarigroup-website/"}],["$","meta","4",{"property":"og:title","content":"Sri Vari Group | Ready-Mix Concrete, Solid Blocks & Aggregates in Bengaluru"}],["$","meta","5",{"property":"og:description","content":"Sri Vari Group supplies ready-mix concrete (M5–M70), concrete solid blocks and graded aggregates across Bengaluru. ISO 9001:2015 and QCI certified, IS-compliant quality, since 2002."}],["$","meta","6",{"property":"og:site_name","content":"Sri Vari Group"}],["$","meta","7",{"property":"og:locale","content":"en_IN"}],["$","meta","8",{"property":"og:image","content":"https://kalyan1501.github.io/srivarigroup-website/images/hero-plant.webp"}],["$","meta","9",{"property":"og:image:width","content":"1920"}],["$","meta","10",{"property":"og:image:height","content":"1080"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Sri Vari Group | Ready-Mix Concrete, Solid Blocks & Aggregates in Bengaluru"}],["$","meta","14",{"name":"twitter:description","content":"Sri Vari Group supplies ready-mix concrete (M5–M70), concrete solid blocks and graded aggregates across Bengaluru. ISO 9001:2015 and QCI certified, IS-compliant quality, since 2002."}],["$","meta","15",{"name":"twitter:image","content":"https://kalyan1501.github.io/srivarigroup-website/images/hero-plant.webp"}],["$","meta","16",{"name":"twitter:image:width","content":"1920"}],["$","meta","17",{"name":"twitter:image:height","content":"1080"}],["$","link","18",{"rel":"icon","href":"/srivarigroup-website/brand/mark.png"}],["$","link","19",{"rel":"apple-touch-icon","href":"/srivarigroup-website/brand/mark.png"}],["$","$L16","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$a"}},"a":"$@18","u":"$@19","b":"TXwi42d3HlKoNZ9XjSQ2z"}
+10:null
+19:true
+a:300
+a:C
+18:0
+8:"$undefined"
+17:"$undefined"
+11:"$undefined"
