@@ -21,20 +21,26 @@ const condensed = Roboto_Condensed({
 
 const title = "Sri Vari Group | Ready-Mix Concrete, Solid Blocks & Aggregates in Bengaluru";
 
+// Only set for the static GitHub Pages preview; empty for the real site.
+const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const isPreview = process.env.NEXT_PUBLIC_PREVIEW === "1";
+
 export const metadata: Metadata = {
-  metadataBase: new URL(site.url),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_ORIGIN ?? site.url),
   title: { default: title, template: "%s | Sri Vari Group" },
   description: site.description,
-  icons: { icon: "/brand/mark.png", apple: "/brand/mark.png" },
+  // The preview duplicates the real site, so keep it out of search results.
+  ...(isPreview ? { robots: { index: false, follow: false } } : {}),
+  icons: { icon: `${base}/brand/mark.png`, apple: `${base}/brand/mark.png` },
   openGraph: {
     type: "website",
     siteName: site.name,
     locale: "en_IN",
     title,
     description: site.description,
-    images: [{ url: "/images/hero-plant.webp", width: 1920, height: 1080 }],
+    images: [{ url: `${base}/images/hero-plant.webp`, width: 1920, height: 1080 }],
   },
-  alternates: { canonical: "/" },
+  alternates: { canonical: `${base}/` },
 };
 
 export const viewport: Viewport = { themeColor: "#070d33" };
